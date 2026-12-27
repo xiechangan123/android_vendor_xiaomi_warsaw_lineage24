@@ -4946,6 +4946,8 @@ PRODUCT_PACKAGES += \
     libpostprocinfo \
     libproj_qmot_tracker \
     libproj_sot \
+    libqfdadapter \
+    libqfdadapter_vendor \
     libqfdservice \
     libqshcamera \
     librfs_warp \
@@ -5637,3 +5639,23 @@ PRODUCT_PACKAGES += \
     libqllengine
 
 PRODUCT_PACKAGES += androidx.camera.extensions.impl
+
+# Qti FD configuration for the no-Vega selectors. The Qti FD service reads
+# qfdserviceconfig.bin from /vendor/lib64/camera and the config expects the
+# adapter at /vendor/lib64/libqfdadapter.so.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/warsaw/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
+
+# Qti FD tuning configs for the no-Vega Qti FD node; Warsaw libs read these from /odm/lib64/camera.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/chifdnodeconfig.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/chifdnodeconfig.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigoffline.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreview.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigpreviewlite.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigsecure.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideo.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/fdconfigvideolite.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl115indices.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl300v1indices.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxfl300v2indices.bin \
+    vendor/xiaomi/warsaw/proprietary/odm/lib64/camera/camxflcustom300indices.bin:$(TARGET_COPY_OUT_ODM)/lib64/camera/camxflcustom300indices.bin

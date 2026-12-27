@@ -58736,6 +58736,67 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libqfdadapter",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libqfdadapter.so",
+            ],
+            shared_libs: [
+                "libcamxcommonutils",
+                "libcamxfdengine",
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+    enabled: select(soong_config_variable("warsaw_stock_abi","enabled"),{"true":true,default:false,}),
+    stl: "none",
+}
+
+cc_prebuilt_library_shared {
+    name: "libqfdadapter_vendor",
+    stem: "libqfdadapter",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libqfdadapter.so",
+            ],
+            shared_libs: [
+                "libcamxcommonutils",
+                "libcamxfdengine",
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+    enabled: select(soong_config_variable("warsaw_stock_abi","enabled"),{"true":true,default:false,}),
+    stl: "none",
+}
+
+cc_prebuilt_library_shared {
     name: "libqfdservice",
     owner: "xiaomi",
     strip: {
@@ -61136,6 +61197,12 @@ android_app_import {
         "//device/xiaomi/warsaw:miui-cameraopt",
     ],
     enforce_uses_libs: true,
+    // The quicken dexpreopt artifact produced for this stock APK crashes at
+    // MiuiFreeFormManager; runtime compilation from the APK works. Let ART
+    // compile it on first boot instead of shipping the bad odex/vdex.
+    dex_preopt: {
+        enabled: false,
+    },
 }
 
 android_app_import {

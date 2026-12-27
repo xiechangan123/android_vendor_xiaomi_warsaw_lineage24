@@ -10110,6 +10110,26 @@
       "bytes": 620,
       "sha256": "3fa7fb66cb21ffcdfba6ee0a921b609606bb38e3d9ff5c99f449cfecb85e9af4"
     },
+    "proprietary/odm/lib64/camera/camxfl115indices.bin": {
+      "bytes": 9952,
+      "sha256": "8a18cd7be621c56b313cd4ce5a2b7ff86fa5e289257ce41ebe8e1ebf917c19f2"
+    },
+    "proprietary/odm/lib64/camera/camxfl300v1indices.bin": {
+      "bytes": 9952,
+      "sha256": "5c79c6abe02effa5ab856504b3d8c2ccba615237d25cf53b3d1cee94578d676e"
+    },
+    "proprietary/odm/lib64/camera/camxfl300v2indices.bin": {
+      "bytes": 9952,
+      "sha256": "74fc92efa6c2f2ed045781d08241ca74503c8d6d18af733e21967dfced25a6c7"
+    },
+    "proprietary/odm/lib64/camera/camxflcustom300indices.bin": {
+      "bytes": 9952,
+      "sha256": "8a96b3be5e07d043c8825932b6da521dc949ae33c7347c02b921d20e57f31e93"
+    },
+    "proprietary/odm/lib64/camera/chifdnodeconfig.bin": {
+      "bytes": 377,
+      "sha256": "b2709077fd9762a53e32b855b21baa2e4ab73fdca8c040f31ec2ace25659d12a"
+    },
     "proprietary/odm/lib64/camera/com.qti.actuator.warsaw_ofilm_ovx8000_chm9600_wide_i_actuator.so": {
       "bytes": 51616,
       "sha256": "872ca5f1c50fae11855240984f5e1a514a6e4c8232213dc9e6980c59721843bb"
@@ -10629,6 +10649,30 @@
     "proprietary/odm/lib64/camera/components/libdepthmapwrapper_secure.so": {
       "bytes": 35504,
       "sha256": "8c381145bd8cff17316c48eb9794c1a5cafc0ed66504b1f48f574153056effec"
+    },
+    "proprietary/odm/lib64/camera/fdconfigoffline.bin": {
+      "bytes": 873,
+      "sha256": "bf7476e3ed7e8f4037e09cbe5d04b4a69672e08421106824fabfa786d9df6e98"
+    },
+    "proprietary/odm/lib64/camera/fdconfigpreview.bin": {
+      "bytes": 873,
+      "sha256": "a0425730517814c4e1e824e34910105b19110699dba2bf50900df082e1701098"
+    },
+    "proprietary/odm/lib64/camera/fdconfigpreviewlite.bin": {
+      "bytes": 873,
+      "sha256": "9fd1d0c29ff72cdef8bb4c48b48816a6e7c99a9e21dd26412a15015c69be8123"
+    },
+    "proprietary/odm/lib64/camera/fdconfigsecure.bin": {
+      "bytes": 873,
+      "sha256": "6afd1180ab319ab2a4453bbdc09f47785b892f311a641aab573cdfee6f4e8453"
+    },
+    "proprietary/odm/lib64/camera/fdconfigvideo.bin": {
+      "bytes": 873,
+      "sha256": "f29b57575b002c9bd4cf9a04d7eaec18fbad2a3c907f1676a3ccd6750122c416"
+    },
+    "proprietary/odm/lib64/camera/fdconfigvideolite.bin": {
+      "bytes": 873,
+      "sha256": "145ce120a83ade41cd112d1a0f3a8894f780dce2ec2164c1b549f84a9d529419"
     },
     "proprietary/odm/lib64/camera/libchxlogicalcameratable.so": {
       "bytes": 100848,
@@ -12053,6 +12097,10 @@
     "proprietary/odm/lib64/libproj_sot.so": {
       "bytes": 298864,
       "sha256": "a6572792bc9c8c1569966bf4a961b65831ec486845d5437e548096f53384a2a7"
+    },
+    "proprietary/odm/lib64/libqfdadapter.so": {
+      "bytes": 219088,
+      "sha256": "c19179513783e523e8e5cf51f8c9122badc37371c21f48fa291b3b7bd8dff3b0"
     },
     "proprietary/odm/lib64/libqfdservice.so": {
       "bytes": 150344,
@@ -17845,6 +17893,10 @@
     "proprietary/vendor/lib64/camera.device-external-impl.so": {
       "bytes": 486456,
       "sha256": "ad361c5cefd40868268f2d3ed538a8104daa4d4916f597b84b34be36c776efc9"
+    },
+    "proprietary/vendor/lib64/camera/qfdserviceconfig.bin": {
+      "bytes": 440,
+      "sha256": "b2d21edf51eb2815a7d6969e532c4e900eb74356ae17751bcfb3e975f45b385c"
     },
     "proprietary/vendor/lib64/com.android.ozoaudio.notify-V1-ndk.so": {
       "bytes": 118416,
